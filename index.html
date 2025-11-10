@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITNESS POWER</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a href="https://wa.me/18295551234" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<body>
+
+    <button class="btn-theme-toggle" id="themeToggle">Cambiar Tema</button>
+
+    <header class="header">
+        <div class="logo">
+            <img src="logo-fitness-power.png" alt="Logo Fitness & Power">
+            <span class="brand-text"><span class="red">FITNESS</span> POWER</span>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#clases">Clases</a></li>
+                <li><a href="#entrenadores">Entrenadores</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#registro">Registro</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero-section reveal">
+        <div class="hero-content">
+            <h1 class="headline-large">FITNESS & POWER</h1>
+            <p class="headline-small">Tu cuerpo es el resultado de tus hábitos. Empieza hoy.</p>
+            <a href="#precios" class="btn btn-primary">VER PRECIOS</a>
+        </div>
+        <div class="hero-background" style="background-image: url('gym-main-hero.png');" data-speed="0.4"></div>
+    </section>
+
+    <!-- DESCRIPCIÓN PRINCIPAL -->
+    <section class="offer-section reveal">
+        <div class="offer-card">
+            <h2 class="title-offer">TU MEJOR VERSIÓN COMIENZA AQUÍ</h2>
+            <div class="separator-line"></div>
+            <p class="text-offer">
+                Entrenar no es solo físico. Es disciplina, enfoque y transformación interior. Aquí te guiamos a ser tu mejor versión.
+            </p>
+            <div class="image-offer">
+                <img src="man-dumbbells.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- CLASES -->
+<section id="clases" class="clases-entrenadores-section reveal" style="padding:80px 5%; text-align:center;">
+    <div class="section-header">
+        <h2>CLASES Y ENTRENAMIENTO</h2>
+        <div class="separator-line"></div>
+        <p class="section-desc">Clases diseñadas para romper límites y mantener la motivación en lo más alto.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <!-- TARJETA 1 -->
+        <div class="trainer-card card reveal">
+            <img src="group-class.png" alt="Clases dinámicas">
+            <div class="card-info">
+                <h3>HIIT & Cardio</h3>
+                <p><strong>Días:</strong> Lunes a Viernes</p>
+                <p><strong>Horario:</strong> 6:00 AM - 7:00 AM</p>
+                <p class="highlight">Muy popular</p>
+                <a href="https://wa.me/18295551234" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Contactar
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 2 -->
+        <div class="trainer-card card reveal">
+            <img src="personal-trainer.png" alt="Entrenadores expertos">
+            <div class="card-info">
+                <h3>Zumba & Dance</h3>
+                <p><strong>Días:</strong> Lunes, Miércoles y Viernes</p>
+                <p><strong>Horario:</strong> 5:00 PM - 6:00 PM</p>
+                <p class="highlight">Alta demanda</p>
+                <a href="https://wa.me/18295551234" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Contactar
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 3 -->
+        <div class="trainer-card card reveal">
+            <img src="yoga-class.png" alt="Yoga & Flexibilidad">
+            <div class="card-info">
+                <h3>Yoga & Flexibilidad</h3>
+                <p><strong>Días:</strong> Martes y Jueves</p>
+                <p><strong>Horario:</strong> 7:00 AM - 8:00 AM</p>
+                <p class="highlight">Ideal para principiantes</p>
+                <a href="https://wa.me/18295551234" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Contactar
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 4 -->
+        <div class="trainer-card card reveal">
+            <img src="strength-class.png" alt="Fuerza & Hipertrofia">
+            <div class="card-info">
+                <h3>Fuerza & Hipertrofia</h3>
+                <p><strong>Días:</strong> Martes y Jueves</p>
+                <p><strong>Horario:</strong> 6:00 PM - 8:00 PM</p>
+                <p class="highlight">Grupos reducidos</p>
+                <a href="https://wa.me/18295551234" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Contactar
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 5 -->
+        <div class="trainer-card card reveal">
+            <img src="pilates-class.png" alt="Pilates & Core">
+            <div class="card-info">
+                <h3>Pilates & Core</h3>
+                <p><strong>Días:</strong> Lunes, Miércoles y Viernes</p>
+                <p><strong>Horario:</strong> 8:00 AM - 9:00 AM</p>
+                <p class="highlight">Clase completa</p>
+                <a href="https://wa.me/18295551234" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Contactar
+                </a>
+            </div>
+        </div>
+
+        <!-- TARJETA 6 -->
+        <div class="trainer-card card reveal">
+            <img src="crossfit-class.png" alt="CrossFit & Condición">
+            <div class="card-info">
+                <h3>CrossFit & Condición</h3>
+                <p><strong>Días:</strong> Lunes a Sábado</p>
+                <p><strong>Horario:</strong> 5:00 AM - 7:00 AM</p>
+                <p class="highlight">Nivel avanzado</p>
+                <a href="https://wa.me/18295551234" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Contactar
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- SECCIÓN ENTRENADORES -->
+    <section id="entrenadores" class="entrenadores-section reveal" style="padding:80px 5%; text-align:center;">
+        <div class="section-header">
+            <h2>NUESTROS ENTRENADORES</h2>
+            <div class="separator-line"></div>
+            <p class="section-desc">Profesionales apasionados que guían tu progreso con disciplina, motivación y técnica.</p>
+        </div>
+
+        <div class="card-grid">
+
+            <div class="trainer-card card reveal">
+                <img src="trainer1.png" alt="Entrenadora">
+                <div class="card-info">
+                    <h3>Laura Martínez</h3>
+                    <p><strong>Clase:</strong> Zumba & Cardio Dance</p>
+                    <p><strong>Días:</strong> Lunes a Viernes</p>
+                    <p><strong>Horario:</strong> 6:00 PM - 8:00 PM</p>
+                    <p class="highlight">+45 personas en su grupo</p>
+                    <a href="https://wa.me/18295551234?text=Hola%20Laura,%20quiero%20más%20información" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                </div>
+            </div>
+
+            <div class="trainer-card card reveal">
+                <img src="trainer2.png" alt="Entrenador">
+                <div class="card-info">
+                    <h3>Carlos Fernández</h3>
+                    <p><strong>Clase:</strong> Fuerza y Hipertrofia</p>
+                    <p><strong>Días:</strong> Lunes, Miércoles y Viernes</p>
+                    <p><strong>Horario:</strong> 5:00 PM - 9:00 PM</p>
+                    <p class="highlight">Muy solicitado</p>
+                    <a href="https://wa.me/18295551234?text=Hola%20Carlos,%20quiero%20más%20información" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                </div>
+            </div>
+
+            <div class="trainer-card card reveal">
+                <img src="trainer3.png" alt="Entrenador">
+                <div class="card-info">
+                    <h3>Ana Rodríguez</h3>
+                    <p><strong>Clase:</strong> Pilates & Core</p>
+                    <p><strong>Días:</strong> Martes y Jueves</p>
+                    <p><strong>Horario:</strong> 10:00 AM - 12:00 PM</p>
+                    <p class="highlight">Grupo lleno todas las semanas</p>
+                    <a href="https://wa.me/18295551234?text=Hola%20Ana,%20quiero%20más%20información" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                </div>
+            </div>
+
+            <div class="trainer-card card reveal">
+                <img src="trainer4.png" alt="Entrenador">
+                <div class="card-info">
+                    <h3>José Ramírez</h3>
+                    <p><strong>Clase:</strong> CrossFit</p>
+                    <p><strong>Días:</strong> Lunes a Sábado</p>
+                    <p><strong>Horario:</strong> 6:00 AM - 9:00 AM</p>
+                    <p class="highlight">Atleta competitivo</p>
+                    <a href="https://wa.me/18295551234?text=Hola%20José,%20quiero%20más%20información" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                </div>
+            </div>
+
+            <div class="trainer-card card reveal">
+                <img src="trainer5.png" alt="Entrenador">
+                <div class="card-info">
+                    <h3>Victoria Reyes</h3>
+                    <p><strong>Clase:</strong> Yoga & Flexibilidad</p>
+                    <p><strong>Días:</strong> Martes, Jueves y Sábados</p>
+                    <p><strong>Horario:</strong> 7:00 AM - 9:00 AM</p>
+                    <p class="highlight">Recomendada para nuevas personas</p>
+                    <a href="https://wa.me/18295551234?text=Hola%20Victoria,%20quiero%20más%20información" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                </div>
+            </div>
+
+            <div class="trainer-card card reveal">
+                <img src="trainer6.png" alt="Entrenador">
+                <div class="card-info">
+                    <h3>David López</h3>
+                    <p><strong>Clase:</strong> Boxeo & Condición Física</p>
+                    <p><strong>Días:</strong> Lunes a Viernes</p>
+                    <p><strong>Horario:</strong> 4:00 PM - 7:00 PM</p>
+                    <p class="highlight">Entrenador certificado en combate</p>
+                    <a href="https://wa.me/18295551234?text=Hola%20David,%20quiero%20más%20información" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section id="precios" class="precios-section reveal">
+        <div class="section-header">
+            <h2>PLANES Y PRECIOS</h2>
+            <p class="section-desc">Invertir en ti es la mejor decisión que harás este año.</p>
+            <div class="separator-line"></div>
+        </div>
+
+        <div class="card-grid">
+            <!-- TARJETA 1 -->
+            <div class="card">
+                <div class="card-info">
+                    <h3>BÁSICO</h3>
+                    <p>RD$1,000 / mes</p>
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Acceso ilimitado a zona de cardio</li>
+                        <li><i class="fas fa-check-circle"></i> Pesas y fuerza</li>
+                        <li><i class="fas fa-check-circle"></i> Vestidores y duchas</li>
+                    </ul>
+                </div>
+                <a href="#registro" class="btn btn-secondary">UNIRME</a>
+            </div>
+
+            <!-- TARJETA 2 (DESTACADA) -->
+            <div class="card premium-plan">
+                <div class="card-info">
+                    <h3>FULL VIP</h3>
+                    <p>RD$3,000 / mes</p>
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Todo lo del Básico</li>
+                        <li><i class="fas fa-check-circle"></i> Clases grupales ilimitadas</li>
+                        <li><i class="fas fa-check-circle"></i> Evaluación personal 1 vez/mes</li>
+                        <li><i class="fas fa-check-circle"></i> Acceso a sauna y zona premium</li>
+                    </ul>
+                </div>
+                <a href="#registro" class="btn btn-secondary">UNIRME</a>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="card">
+                <div class="card-info">
+                    <h3>PLAN ANUAL</h3>
+                    <p>RD$79 / mes (pagado anual)</p>
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Todo lo del Básico</li>
+                        <li><i class="fas fa-check-circle"></i> 1 mes gratis</li>
+                        <li><i class="fas fa-check-circle"></i> Clases limitadas</li>
+                        <li><i class="fas fa-times-circle"></i> No incluye entrenador personal</li>
+                    </ul>
+                </div>
+                <a href="#registro" class="btn btn-secondary">UNIRME</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTRO (WHATSAPP) -->
+    <section id="registro" class="registro-section reveal">
+        <div class="section-header">
+            <h2>REGÍSTRATE</h2>
+            <p class="section-desc">Tu transformación comienza aquí. Un mensaje es el primer paso.</p>
+            <div class="separator-line"></div>
+        </div>
+
+        <form id="formWhatsApp" class="registro-form">
+            <input id="nombre" type="text" placeholder="Nombre Completo" required>
+            <input id="telefono" type="tel" placeholder="Número de Teléfono" required>
+            <select id="plan">
+                <option value="Básico - RD$1,000">Básico — RD$1,000</option>
+                <option value="Premium - RD$1,800">Premium — RD$1,800</option>
+                <option value="Full VIP - RD$3,000">Full VIP — RD$3,000</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Inscribirme por WhatsApp</button>
+        </form>
+    </section>
+
+    <!-- CONTACTO PREMIUM -->
+    <section id="contacto" class="contacto-premium reveal">
+        <div class="contacto-container">
+
+            <div class="contacto-info">
+                <h2>CONTÁCTANOS</h2>
+                <p class="section-desc">Acércate, entrena y forma parte de nuestra comunidad FITNESS POWER.</p>
+                <div class="separator-line"></div>
+
+                <p><i class="fas fa-map-marker-alt"></i> Calle Principal #24, Santo Domingo, RD</p>
+                <p><i class="fas fa-clock"></i> Lunes a Sábado: 6:00 AM - 10:00 PM</p>
+                <p><i class="fas fa-phone"></i> +1 829 555 1234</p>
+
+                <a href="https://wa.me/18295551234" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Hablar por WhatsApp
+                </a>
+            </div>
+
+            <div class="contacto-map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.514969836191!2d-69.89683968509463!3d18.45502858744448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf89023d01483f%3A0x5d5fb4109eca5fbd!2sSanto%20Domingo%2C%20Dominican%20Republic!5e0!3m2!1ses!2sdo!4v1700000000000"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+        <section class="comentarios-section section">
+    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    <div class="comentarios-row">
+
+        <!-- Comentario ejemplo 1 -->
+        <div class="comentario-card">
+        <img src="avatar1.jpg" alt="Avatar" class="comentario-avatar">
+        <p>Excelente servicio y ambiente motivador. ¡Me encantó!</p>
+        <h4>Juan Pérez</h4>
+        </div>
+
+        <!-- Comentario ejemplo 2 -->
+        <div class="comentario-card">
+        <img src="avatar2.jpg" alt="Avatar" class="comentario-avatar">
+        <p>Profesionales y atentos. Me ayudaron a alcanzar mis objetivos.</p>
+        <h4>María López</h4>
+        </div>
+
+        <!-- Comentario ejemplo 3 -->
+        <div class="comentario-card">
+        <img src="avatar3.jpg" alt="Avatar" class="comentario-avatar">
+        <p>Muy buen ambiente y clases muy completas. ¡Recomendado!</p>
+        <h4>Carlos Sánchez</h4>
+        </div>
+
+        <!-- Comentario “Agregar tu opinión” -->
+        <div class="comentario-card agregar-comentario">
+        <img src="add-avatar.png" alt="Agregar tu comentario" class="comentario-avatar">
+        <p>Comparte tu experiencia con nosotros</p>
+        <button class="btn btn-primary">Agregar tu comentario</button>
+        </div>
+
+    </div>
+        </section>
+
+
+
+
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+        <div class="footer-logo">
+            <img src="logo-fitness-power.png" alt="Fitness Power">
+            <p>Fitness Power es tu aliado para alcanzar tus metas con entrenadores certificados y programas personalizados.</p>
+        </div>
+        </div>
+
+        <div class="footer-col">
+        <h3>Enlaces Rápidos</h3>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#clases">Clases</a></li>
+            <li><a href="#precios">Precios</a></li>
+            <li><a href="#entrenadores">Entrenadores</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        </div>
+
+        <div class="footer-col">
+        <h3>Contacto</h3>
+        <p><i class="fas fa-phone"></i> +1 829 555 1234</p>
+        <p><i class="fas fa-envelope"></i> info@fitnesspower.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Santo Domingo, RD</p>
+        <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        </div>
+
+        <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p>Suscríbete para recibir promociones y novedades</p>
+        <form>
+            <input type="email" placeholder="Tu correo" />
+            <button type="submit" class="btn btn-primary">Suscribirse</button>
+        </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Fitness Power. Todos los derechos reservados. | <a href="#">Política de Privacidad</a></p>
+    </div>
+    </footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
